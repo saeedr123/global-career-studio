@@ -194,7 +194,7 @@ export default function Home() {
           <p className="text-sm font-semibold uppercase tracking-wide text-slate-300">Free consultation</p>
           <h2 className="hero-title mt-3">Not sure where to start?</h2>
           <p className="lead mt-4 max-w-2xl text-slate-200">
-            Tell NVConsult what you need, then book a free 20-minute consultation if a call is the
+            Tell NVConsult what you need, then book a free 10-minute consultation if a call is the
             right next step.
           </p>
           <p className="mt-6">
