@@ -11,7 +11,7 @@ import ErrorNotice from "../components/ErrorNotice";
 // list, goal of study, work, or business, and one short optional
 // line about what they need help with. After submit the routing
 // follows the need. A consultation, or both, shows the booking link
-// to the free 20-minute consultation, with the name and email
+// to the free 10-minute consultation, with the name and email
 // carried as query parameters so the booking form is prefilled.
 // The link is a plain visible link the visitor clicks, never an
 // automatic redirect. A CV review only shows a confirmation that
@@ -26,7 +26,7 @@ const NEED_OPTIONS = [
   {
     id: "consultation",
     title: "Free consultation call",
-    text: "Book a free 20-minute call with NVConsult about your route abroad."
+    text: "Book a free 10-minute call with NVConsult about your route abroad."
   },
   {
     id: "review",
@@ -224,7 +224,7 @@ export default function HumanHelpPage() {
           <h2 className="section-title">Your request is saved</h2>
           <div className="notice-success mt-4">
             <p className="text-ink">
-              Your details are saved for {name}. The next step is your free 20-minute
+              Your details are saved for {name}. The next step is your free 10-minute
               consultation.
             </p>
             <p className="mt-3">
